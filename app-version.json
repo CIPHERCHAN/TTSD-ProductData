@@ -1,6 +1,6 @@
 {
-  "version": "3.4.7",
+  "version": "3.4.8",
   "url": "https://github.com/CIPHERCHAN/TTSD-Releases/releases/download/TTSD-V3/T3CHS.Transsion.Software.exe",
-  "notes": "v3.4.6\n\n• Rollback TPS Agent to older version due to new display error on older model cpu.",
+  "notes": "v3.4.8\n\n• Unlock Bootloader now skips Volume Down automatically on Transsion devices — one click to unlock.\n• Flash any recovery (TWRP, OrangeFox, PBRP), not just TWRP.\n• New notifications: account activated / extended, credits added, plus red alerts for low credit & near expiry — bell + blinking dot in the top bar.\n• Install your own local modules straight from TMM.\n• Files tab opens to internal storage (sdcard) by default.\n• Sign-up: added a \"Don't have a code?\" link to contact an admin.",
   "required": true
 }
