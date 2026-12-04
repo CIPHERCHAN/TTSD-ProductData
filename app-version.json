@@ -1,6 +1,6 @@
 {
-  "version": "3.4.9",
+  "version": "3.5.0",
   "url": "https://github.com/CIPHERCHAN/TTSD-Releases/releases/download/TTSD-V3/T3CHS.Transsion.Software.exe",
-  "notes": "v3.4.9\n\n• New User tab — now your landing screen: remaining credits, days left, your T3CHS code (copy-only), download history, favorite models, most-used tools and recent notifications all in one place.\n• Upload a profile photo / logo that follows your account across PCs.\n• Files tab is now split two-pane — internal storage and SD card side by side, with drag-and-drop between them.\n• Progress bar on every transfer and drag-and-drop, both phone→PC and PC→phone.\n• SD card now auto-detects the correct location.\n• Fixed large files sometimes coming out corrupted when dragged to the PC.\n• Manual \"Check for update\" button, plus a pop-up alert when an update is detected while the tool is open.",
+  "notes": "v3.5.0\n\n• Hardened, more reliable firmware connection — the firmware list now loads through a secured server path.\n• Security & stability improvements under the hood.\n\nThis is a required update — please update to keep the firmware list working.",
   "required": true
 }
