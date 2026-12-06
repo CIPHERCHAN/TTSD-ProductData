@@ -1,6 +1,6 @@
 {
-  "version": "3.5.0",
+  "version": "3.5.1",
   "url": "https://github.com/CIPHERCHAN/TTSD-Releases/releases/download/TTSD-V3/T3CHS.Transsion.Software.exe",
-  "notes": "v3.5.0\n\n• Hardened, more reliable firmware connection — the firmware list now loads through a secured server path.\n• Security & stability improvements under the hood.\n\nThis is a required update — please update to keep the firmware list working.",
+  "notes": "v3.5.1\n\n• New: Announcements — important notices from the T3CHS team now show right in the tool.\n• Security & stability improvements under the hood.\n• Minor fixes and maintenance.\n\nThis is a required update — please update to continue.",
   "required": true
 }
