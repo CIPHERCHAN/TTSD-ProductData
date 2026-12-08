@@ -1,6 +1,6 @@
 {
-  "version": "3.5.2",
+  "version": "3.5.3",
   "url": "https://github.com/CIPHERCHAN/TTSD-Releases/releases/download/TTSD-V3/T3CHS.Transsion.Software.exe",
-  "notes": "v3.5.2\n\n• Security & stability improvements under the hood.\n• Improved connection reliability.\n• Minor fixes and maintenance.\n\nThis is a required update — please update to continue.",
+  "notes": "v3.5.3\n\n• Fixed an issue that could interrupt partition and credit-based downloads.\n• Security & stability improvements under the hood.\n• Improved connection reliability.\n• Minor fixes and maintenance.\n\nThis is a required update — please update to continue.",
   "required": true
 }
