@@ -1,6 +1,6 @@
 {
-  "version": "3.5.4",
+  "version": "3.5.5",
   "url": "https://github.com/CIPHERCHAN/TTSD-Releases/releases/download/TTSD-V3/T3CHS.Transsion.Software.exe",
-  "notes": "v3.5.4\n\n• New: LSposed Modules tab ...\n• More module repositories now load ...\n• Improved connection reliability ...\n• Interface refinements and minor fixes.\n\nThis is a required update — please update to continue.",
+  "notes": "v3.5.5\n\n• New: TAC (T3CHS App Center) tab — search and explore apps directly from the Play Store within TTSD.\n• New: Direct app installation via ADB or download apps to your PC.\n• No need for customers to disconnect their devices just to download banking apps or Facebook Messenger.\n• Technicians can now quickly find and download tools such as Root Checker directly through TAC.\n• Improved technician workflow and convenience.\n\nThis is a required update — please update to continue.",
   "required": true
 }
